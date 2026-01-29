@@ -42,7 +42,7 @@ export default function Home() {
     <div className="flex min-h-screen flex-col bg-slate-50 font-sans">
       <Hero
         title="Formação Material de Educação Financeira"
-        subtitle="Curso autoinstrucional para educadores da SME-Rio"
+        subtitle="Conteúdo do Módulo 1 para educadores da SME-Rio"
       />
 
       <main className="container mx-auto px-4 py-8 md:px-6 md:py-12 max-w-5xl space-y-16">
